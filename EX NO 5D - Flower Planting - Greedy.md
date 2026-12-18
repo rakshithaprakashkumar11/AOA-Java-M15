@@ -55,8 +55,6 @@ A valid flower assignment always exists
 ```
 /*
 Program to implement Reverse a String
-Developed by: AJINA JOSHPIN
-Register Number:212223230008
 */
 
 import java.util.*;
