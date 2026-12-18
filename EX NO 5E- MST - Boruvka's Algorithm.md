@@ -46,8 +46,6 @@ Find the MST using Boruvka's Algorithm for a weighted undirected graph.
 ```
 /*
 Program to implement Reverse a String
-Developed by: AJINA JOSHPIN
-Register Number:212223230008
 */
 import java.util.*;
 
